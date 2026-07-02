@@ -1,0 +1,24 @@
+{
+    "active_profile": {
+        "id": "CHILD_A",
+        "reading_tier": 2,
+        "active_target_sound": "sh",
+        "target_phonics_sounds": [
+            "ch",
+            "sh",
+            {
+                "sound": "th",
+                "status": "mastered"
+            },
+            "wh",
+            "str"
+        ],
+        "interests": [
+            "space",
+            "cycling",
+            "unicorns",
+            "drawing",
+            "butterflies"
+        ]
+    }
+}
